@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:39:15Z",
+  "updated": "2026-12-07T03:04:57Z",
   "campaigns": {
     "1176": {
       "name": "Elgiganten SE – AON Juni",
@@ -237,20 +237,20 @@
       "products": {
         "A.E": {
           "booked": 9142.49,
-          "delivered": 1894.03,
-          "pct": 20.7,
-          "impressions": 25964,
+          "delivered": 1917.82,
+          "pct": 21.0,
+          "impressions": 26290,
           "clicks": 7,
           "ctr": 0.03,
           "_units": 125328.0
         },
         "ROC": {
           "booked": 19377.89,
-          "delivered": 4548.92,
-          "pct": 23.5,
-          "impressions": 62358,
-          "clicks": 113,
-          "ctr": 0.18,
+          "delivered": 4678.62,
+          "pct": 24.1,
+          "impressions": 64136,
+          "clicks": 119,
+          "ctr": 0.19,
           "_units": 265638.0
         },
         "Welcome Page": {
@@ -582,20 +582,20 @@
       "products": {
         "Welcome Page": {
           "booked": 56400.0,
-          "delivered": 12282.23,
-          "pct": 21.8,
-          "impressions": 43554,
-          "clicks": 615,
-          "ctr": 1.41,
+          "delivered": 12509.52,
+          "pct": 22.2,
+          "impressions": 44360,
+          "clicks": 629,
+          "ctr": 1.42,
           "_units": 200000.0
         },
         "ROC": {
           "booked": 84599.96,
-          "delivered": 16815.39,
-          "pct": 19.9,
-          "impressions": 235415,
-          "clicks": 533,
-          "ctr": 0.23,
+          "delivered": 17253.18,
+          "pct": 20.4,
+          "impressions": 241544,
+          "clicks": 541,
+          "ctr": 0.22,
           "_units": 1184397.0
         }
       }
