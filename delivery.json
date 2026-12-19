@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:38:52Z",
+  "updated": "2026-12-19T16:41:14Z",
   "campaigns": {
     "1176": {
       "name": "Elgiganten SE – AON Juni",
@@ -237,29 +237,29 @@
       "products": {
         "A.E": {
           "booked": 9142.49,
-          "delivered": 5746.01,
-          "pct": 62.8,
-          "impressions": 78768,
+          "delivered": 5803.56,
+          "pct": 63.5,
+          "impressions": 79557,
           "clicks": 10,
           "ctr": 0.01,
           "_units": 125328.0
         },
         "ROC": {
           "booked": 19377.89,
-          "delivered": 9835.35,
+          "delivered": 9840.68,
           "pct": 50.8,
-          "impressions": 134826,
+          "impressions": 134899,
           "clicks": 242,
           "ctr": 0.18,
           "_units": 265638.0
         },
         "Welcome Page": {
           "booked": 33928.42,
-          "delivered": 22565.95,
-          "pct": 66.5,
-          "impressions": 78354,
-          "clicks": 827,
-          "ctr": 1.06,
+          "delivered": 22842.43,
+          "pct": 67.3,
+          "impressions": 79314,
+          "clicks": 833,
+          "ctr": 1.05,
           "_units": 117807.0
         }
       }
@@ -563,19 +563,19 @@
       "products": {
         "Welcome Page": {
           "booked": 56400.0,
-          "delivered": 34152.74,
-          "pct": 60.6,
-          "impressions": 121109,
-          "clicks": 1659,
-          "ctr": 1.37,
+          "delivered": 34881.99,
+          "pct": 61.8,
+          "impressions": 123695,
+          "clicks": 1704,
+          "ctr": 1.38,
           "_units": 200000.0
         },
         "ROC": {
           "booked": 84599.96,
-          "delivered": 40262.37,
-          "pct": 47.6,
-          "impressions": 563672,
-          "clicks": 1314,
+          "delivered": 40363.58,
+          "pct": 47.7,
+          "impressions": 565089,
+          "clicks": 1320,
           "ctr": 0.23,
           "_units": 1184397.0
         }
@@ -781,28 +781,28 @@
       "products": {
         "A.E": {
           "booked": 41348.73,
-          "delivered": 36388.01,
-          "pct": 88.0,
-          "impressions": 498818,
-          "clicks": 568,
-          "ctr": 0.11,
+          "delivered": 37355.02,
+          "pct": 90.3,
+          "impressions": 512074,
+          "clicks": 589,
+          "ctr": 0.12,
           "_units": 566821.0
         },
         "ROC": {
           "booked": 41348.73,
-          "delivered": 35214.71,
-          "pct": 85.2,
-          "impressions": 482734,
-          "clicks": 832,
+          "delivered": 35721.34,
+          "pct": 86.4,
+          "impressions": 489679,
+          "clicks": 840,
           "ctr": 0.17,
           "_units": 566821.0
         },
         "Welcome Page": {
           "booked": 192960.58,
-          "delivered": 174799.87,
-          "pct": 90.6,
-          "impressions": 606944,
-          "clicks": 8014,
+          "delivered": 177776.64,
+          "pct": 92.1,
+          "impressions": 617280,
+          "clicks": 8156,
           "ctr": 1.32,
           "_units": 670002.0
         }
