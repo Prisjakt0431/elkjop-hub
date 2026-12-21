@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:33:34Z",
+  "updated": "2026-12-21T22:52:29Z",
   "campaigns": {
     "1176": {
       "name": "Elgiganten SE – AON Juni",
@@ -237,28 +237,28 @@
       "products": {
         "A.E": {
           "booked": 9142.49,
-          "delivered": 6362.79,
-          "pct": 69.6,
-          "impressions": 87223,
+          "delivered": 6463.96,
+          "pct": 70.7,
+          "impressions": 88610,
           "clicks": 11,
           "ctr": 0.01,
           "_units": 125328.0
         },
         "ROC": {
           "booked": 19377.89,
-          "delivered": 10306.02,
-          "pct": 53.2,
-          "impressions": 141278,
-          "clicks": 256,
+          "delivered": 10818.77,
+          "pct": 55.8,
+          "impressions": 148307,
+          "clicks": 271,
           "ctr": 0.18,
           "_units": 265638.0
         },
         "Welcome Page": {
           "booked": 33928.42,
-          "delivered": 24574.18,
-          "pct": 72.4,
-          "impressions": 85327,
-          "clicks": 913,
+          "delivered": 24970.46,
+          "pct": 73.6,
+          "impressions": 86703,
+          "clicks": 928,
           "ctr": 1.07,
           "_units": 117807.0
         }
@@ -563,20 +563,20 @@
       "products": {
         "Welcome Page": {
           "booked": 56400.0,
-          "delivered": 38583.24,
-          "pct": 68.4,
-          "impressions": 136820,
-          "clicks": 1928,
-          "ctr": 1.41,
+          "delivered": 39533.02,
+          "pct": 70.1,
+          "impressions": 140188,
+          "clicks": 1993,
+          "ctr": 1.42,
           "_units": 200000.0
         },
         "ROC": {
           "booked": 84599.96,
-          "delivered": 40940.87,
-          "pct": 48.4,
-          "impressions": 573171,
-          "clicks": 1402,
-          "ctr": 0.24,
+          "delivered": 41510.8,
+          "pct": 49.1,
+          "impressions": 581150,
+          "clicks": 1426,
+          "ctr": 0.25,
           "_units": 1184397.0
         }
       }
