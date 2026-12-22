@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:55:49Z",
+  "updated": "2026-12-22T13:43:18Z",
   "campaigns": {
     "1176": {
       "name": "Elgiganten SE – AON Juni",
@@ -237,29 +237,29 @@
       "products": {
         "A.E": {
           "booked": 9142.49,
-          "delivered": 6550.48,
-          "pct": 71.6,
-          "impressions": 89796,
+          "delivered": 6640.94,
+          "pct": 72.6,
+          "impressions": 91036,
           "clicks": 11,
           "ctr": 0.01,
           "_units": 125328.0
         },
         "ROC": {
           "booked": 19377.89,
-          "delivered": 11068.04,
-          "pct": 57.1,
-          "impressions": 151724,
-          "clicks": 277,
-          "ctr": 0.18,
+          "delivered": 11293.88,
+          "pct": 58.3,
+          "impressions": 154820,
+          "clicks": 288,
+          "ctr": 0.19,
           "_units": 265638.0
         },
         "Welcome Page": {
           "booked": 33928.42,
-          "delivered": 25152.19,
-          "pct": 74.1,
-          "impressions": 87334,
-          "clicks": 940,
-          "ctr": 1.08,
+          "delivered": 25405.06,
+          "pct": 74.9,
+          "impressions": 88212,
+          "clicks": 947,
+          "ctr": 1.07,
           "_units": 117807.0
         }
       }
@@ -563,19 +563,19 @@
       "products": {
         "Welcome Page": {
           "booked": 56400.0,
-          "delivered": 39959.12,
-          "pct": 70.8,
-          "impressions": 141699,
-          "clicks": 2023,
-          "ctr": 1.43,
+          "delivered": 40368.02,
+          "pct": 71.6,
+          "impressions": 143149,
+          "clicks": 2055,
+          "ctr": 1.44,
           "_units": 200000.0
         },
         "ROC": {
           "booked": 84599.96,
-          "delivered": 41766.73,
-          "pct": 49.4,
-          "impressions": 584733,
-          "clicks": 1454,
+          "delivered": 42139.66,
+          "pct": 49.8,
+          "impressions": 589954,
+          "clicks": 1474,
           "ctr": 0.25,
           "_units": 1184397.0
         }
